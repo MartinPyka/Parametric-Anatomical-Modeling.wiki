@@ -13,5 +13,5 @@ On the following sides, some important concepts of PAM are explained. An introdu
 * Target Layer: layer of postsynaptic neurons
 * Synaptic Layer: layer for synapses of pre- and postsynaptic neurons
 * Layer has
-* * several types of neuron groups
-* * several synaptic layers
+    * several types of neuron groups
+    * several synaptic layers
