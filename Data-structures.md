@@ -1,4 +1,14 @@
 #Data structure documentation
+##Connection file format
+PAM supports two file formats to save your connections and connection results.
+
+###JSON & numpy
+When using the JSON & numpy file format, your connection is saved in a zip file. This zip file contains a JSON file for all general information about your model and the connections. This JSON file can also be saved separately to recreate your model without the connection results.
+The zip file also contains several .npy files, which each represent the connectivity, the distances and the synapse position for a single connection. These are tagged as *_c.npy, *_d.npy, and *_s.npy, respectively. These files can be read by any python instance using numpy.
+
+###Pickle
+The old format for saving connections and connection results is the python pickle module. The file extension for this file is .pam. This file format can still be used for legacy reasons, and it is advised to use the JSON format to save your work.
+
 ##Spiking data
 To create an animation from spiking data you need the following files, packed into a zip:
 - spikes.csv for the spike timings
