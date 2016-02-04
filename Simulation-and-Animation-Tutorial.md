@@ -40,4 +40,4 @@ If you have closed Blender, you need to reload the model
 2. Make sure that `Simulation Data` points to your generated `spikes.zip`
 3. Scroll down and hit `Generate`
 
-To see the colours, switch the Render Engine to `Blender Render` on the top of your screen
+To see the colours, switch the Render Engine to `Blender Render` on the top of your screen. Press `Alt+A` to start the animation.
