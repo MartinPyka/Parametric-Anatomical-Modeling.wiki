@@ -36,6 +36,7 @@ You can test the installation by starting a python 2 console and typing `import 
 
 ###Animating in Blender
 If you have closed Blender, you need to reload the model
+
 1. In Blender, change to the PAM-Animation tab
 2. Make sure that `Simulation Data` points to your generated `spikes.zip`
 3. Scroll down and hit `Generate`
