@@ -1,4 +1,7 @@
 #Simulation and Animation Tutorial
+
+[Also available as a video tutorial](https://www.youtube.com/watch?v=WRv5sKv6ecM)
+
 This tutorial will show you, how to install PAM and pam-utils, export a model, simulate it with NEST and then animating it in Blender. As an example, `technical.blend` will be used in this tutorial.
 
 Prerequisities:
